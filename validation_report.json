@@ -1,0 +1,30 @@
+{
+ "V1_incremental": {
+  "moves": 3091,
+  "errors": 0,
+  "secs": 0.4
+ },
+ "V2_penalised_vs_exhaustive": {
+  "ok": 135,
+  "total": 135
+ },
+ "V3_constrained_vs_exhaustive": {
+  "ok": 405,
+  "total": 405,
+  "secs": 287.1
+ },
+ "V3b_solve_constrained_vs_exhaustive": {
+  "ok": 234,
+  "total": 234
+ },
+ "V4_penalised_vs_DP_lin": {
+  "ok": 24,
+  "total": 24,
+  "secs": 15.1
+ },
+ "V5_constrained_vs_exact_bipartitions_N20": {
+  "ok": 36,
+  "total": 36,
+  "secs": 57.0
+ }
+}
